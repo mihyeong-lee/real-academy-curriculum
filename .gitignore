@@ -1,0 +1,8 @@
+# 원본/소스 자료 (배포에 불필요)
+*.pdf
+master.png
+Frame*.png
+브로슈어-*.png
+real_academy_curriculum_landing.html
+스크린샷*.png
+.DS_Store
